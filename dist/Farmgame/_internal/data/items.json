@@ -1,0 +1,491 @@
+{
+  "items": [
+    {
+      "id": "parsnip_seeds",
+      "name": "Parsnip Seeds",
+      "category": "seeds",
+      "description": "Plant in Spring. Takes 4 days to grow. A great starter crop for new farmers.",
+      "buy_price": 20,
+      "sell_price": 10,
+      "icon_color": [220, 200, 60],
+      "max_stack": 999,
+      "plant_days": 4,
+      "seasons": ["Spring"]
+    },
+    {
+      "id": "potato_seeds",
+      "name": "Potato Seeds",
+      "category": "seeds",
+      "description": "Plant in Spring. Takes 6 days to grow. May yield extra potatoes at harvest.",
+      "buy_price": 50,
+      "sell_price": 25,
+      "icon_color": [190, 160, 80],
+      "max_stack": 999,
+      "plant_days": 6,
+      "seasons": ["Spring"]
+    },
+    {
+      "id": "turnip_seeds",
+      "name": "Turnip Seeds",
+      "category": "seeds",
+      "description": "Plant in Spring or Autumn. Takes 5 days to grow.",
+      "buy_price": 35,
+      "sell_price": 15,
+      "icon_color": [210, 130, 180],
+      "max_stack": 999,
+      "plant_days": 5,
+      "seasons": ["Spring", "Autumn"]
+    },
+    {
+      "id": "strawberry_seeds",
+      "name": "Strawberry Seeds",
+      "category": "seeds",
+      "description": "Plant in Spring. Takes 8 days. Regrows every 4 days after first harvest.",
+      "buy_price": 100,
+      "sell_price": 50,
+      "icon_color": [220, 50, 60],
+      "max_stack": 999,
+      "plant_days": 8,
+      "seasons": ["Spring"],
+      "regrows_days": 4
+    },
+    {
+      "id": "blueberry_seeds",
+      "name": "Blueberry Seeds",
+      "category": "seeds",
+      "description": "Plant in Summer. Takes 13 days. Regrows every 4 days. Yields 3 berries per harvest.",
+      "buy_price": 80,
+      "sell_price": 40,
+      "icon_color": [80, 100, 200],
+      "max_stack": 999,
+      "plant_days": 13,
+      "seasons": ["Summer"],
+      "regrows_days": 4
+    },
+    {
+      "id": "melon_seeds",
+      "name": "Melon Seeds",
+      "category": "seeds",
+      "description": "Plant in Summer. Takes 12 days to grow. Chance to grow a giant version.",
+      "buy_price": 80,
+      "sell_price": 40,
+      "icon_color": [80, 180, 80],
+      "max_stack": 999,
+      "plant_days": 12,
+      "seasons": ["Summer"]
+    },
+    {
+      "id": "pumpkin_seeds",
+      "name": "Pumpkin Seeds",
+      "category": "seeds",
+      "description": "Plant in Autumn. Takes 13 days. A valuable crop, great for cooking.",
+      "buy_price": 100,
+      "sell_price": 50,
+      "icon_color": [220, 120, 30],
+      "max_stack": 999,
+      "plant_days": 13,
+      "seasons": ["Autumn"]
+    },
+    {
+      "id": "wheat_seeds",
+      "name": "Wheat Seeds",
+      "category": "seeds",
+      "description": "Plant in Summer or Autumn. Takes 4 days. Used in many recipes.",
+      "buy_price": 10,
+      "sell_price": 5,
+      "icon_color": [230, 210, 100],
+      "max_stack": 999,
+      "plant_days": 4,
+      "seasons": ["Summer", "Autumn"]
+    },
+    {
+      "id": "sunflower_seeds",
+      "name": "Sunflower Seeds",
+      "category": "seeds",
+      "description": "Plant in Summer or Autumn. Takes 8 days. Yields sunflower and seeds.",
+      "buy_price": 200,
+      "sell_price": 100,
+      "icon_color": [255, 220, 50],
+      "max_stack": 999,
+      "plant_days": 8,
+      "seasons": ["Summer", "Autumn"]
+    },
+    {
+      "id": "corn_seeds",
+      "name": "Corn Seeds",
+      "category": "seeds",
+      "description": "Plant in Summer or Autumn. Takes 14 days. Regrows every 4 days.",
+      "buy_price": 150,
+      "sell_price": 75,
+      "icon_color": [255, 230, 80],
+      "max_stack": 999,
+      "plant_days": 14,
+      "seasons": ["Summer", "Autumn"],
+      "regrows_days": 4
+    },
+
+    {
+      "id": "parsnip",
+      "name": "Parsnip",
+      "category": "crops",
+      "description": "A spring root vegetable. Tastes great in soups and stews.",
+      "buy_price": null,
+      "sell_price": 35,
+      "icon_color": [230, 210, 120],
+      "max_stack": 999
+    },
+    {
+      "id": "potato",
+      "name": "Potato",
+      "category": "crops",
+      "description": "A versatile starchy root crop. Good for cooking many dishes.",
+      "buy_price": null,
+      "sell_price": 80,
+      "icon_color": [200, 170, 100],
+      "max_stack": 999
+    },
+    {
+      "id": "turnip",
+      "name": "Turnip",
+      "category": "crops",
+      "description": "A hardy root vegetable that grows in cooler seasons.",
+      "buy_price": null,
+      "sell_price": 60,
+      "icon_color": [210, 140, 180],
+      "max_stack": 999
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "category": "crops",
+      "description": "A sweet spring berry. Sells well and makes excellent jam.",
+      "buy_price": null,
+      "sell_price": 120,
+      "icon_color": [220, 40, 50],
+      "max_stack": 999
+    },
+    {
+      "id": "blueberry",
+      "name": "Blueberry",
+      "category": "crops",
+      "description": "A small sweet summer berry. Each harvest yields a handful.",
+      "buy_price": null,
+      "sell_price": 50,
+      "icon_color": [70, 90, 200],
+      "max_stack": 999
+    },
+    {
+      "id": "melon",
+      "name": "Melon",
+      "category": "crops",
+      "description": "A refreshing summer fruit. Can become giant if given enough care.",
+      "buy_price": null,
+      "sell_price": 250,
+      "icon_color": [60, 170, 60],
+      "max_stack": 999
+    },
+    {
+      "id": "pumpkin",
+      "name": "Pumpkin",
+      "category": "crops",
+      "description": "A heavy autumn crop. Popular for decorating and cooking.",
+      "buy_price": null,
+      "sell_price": 320,
+      "icon_color": [200, 100, 20],
+      "max_stack": 999
+    },
+    {
+      "id": "wheat",
+      "name": "Wheat",
+      "category": "crops",
+      "description": "A basic grain used in bread, beer, and many other recipes.",
+      "buy_price": null,
+      "sell_price": 25,
+      "icon_color": [210, 190, 80],
+      "max_stack": 999
+    },
+    {
+      "id": "corn",
+      "name": "Corn",
+      "category": "crops",
+      "description": "A golden summer and autumn crop. Sweet and versatile in cooking.",
+      "buy_price": null,
+      "sell_price": 50,
+      "icon_color": [240, 220, 60],
+      "max_stack": 999
+    },
+    {
+      "id": "sunflower",
+      "name": "Sunflower",
+      "category": "crops",
+      "description": "A bright and cheerful flower. The seeds can be pressed for oil.",
+      "buy_price": null,
+      "sell_price": 80,
+      "icon_color": [240, 210, 40],
+      "max_stack": 999
+    },
+
+    {
+      "id": "hoe",
+      "name": "Hoe",
+      "category": "tools",
+      "description": "Used to till soil for planting. Essential for any farmer.",
+      "buy_price": 50,
+      "sell_price": 25,
+      "icon_color": [140, 100, 50],
+      "max_stack": 1
+    },
+    {
+      "id": "watering_can",
+      "name": "Watering Can",
+      "category": "tools",
+      "description": "Used to water crops. Keep it filled at a water source.",
+      "buy_price": 50,
+      "sell_price": 25,
+      "icon_color": [80, 140, 200],
+      "max_stack": 1
+    },
+    {
+      "id": "axe",
+      "name": "Axe",
+      "category": "tools",
+      "description": "Chops trees and large stumps. Upgrade it to fell bigger trees.",
+      "buy_price": 100,
+      "sell_price": 50,
+      "icon_color": [180, 60, 40],
+      "max_stack": 1
+    },
+    {
+      "id": "pickaxe",
+      "name": "Pickaxe",
+      "category": "tools",
+      "description": "Breaks rocks and mines ores. Upgrade to break harder materials.",
+      "buy_price": 100,
+      "sell_price": 50,
+      "icon_color": [160, 160, 180],
+      "max_stack": 1
+    },
+    {
+      "id": "scythe",
+      "name": "Scythe",
+      "category": "tools",
+      "description": "Harvests crops and cuts grass. Very efficient over large areas.",
+      "buy_price": 0,
+      "sell_price": 0,
+      "icon_color": [200, 180, 80],
+      "max_stack": 1
+    },
+    {
+      "id": "fishing_rod",
+      "name": "Fishing Rod",
+      "category": "tools",
+      "description": "Used to fish in rivers, lakes, and the ocean. Try your luck!",
+      "buy_price": 200,
+      "sell_price": 100,
+      "icon_color": [100, 160, 100],
+      "max_stack": 1
+    },
+
+    {
+      "id": "fried_egg",
+      "name": "Fried Egg",
+      "category": "food",
+      "description": "A simple and satisfying meal. Restores 50 energy.",
+      "buy_price": null,
+      "sell_price": 35,
+      "icon_color": [250, 230, 80],
+      "max_stack": 99,
+      "energy_restore": 50
+    },
+    {
+      "id": "salad",
+      "name": "Salad",
+      "category": "food",
+      "description": "A fresh mix of vegetables. Restores 113 energy.",
+      "buy_price": 110,
+      "sell_price": 110,
+      "icon_color": [80, 180, 80],
+      "max_stack": 99,
+      "energy_restore": 113
+    },
+    {
+      "id": "cooked_parsnip",
+      "name": "Cooked Parsnip",
+      "category": "food",
+      "description": "A hot roasted parsnip. Restores 54 energy.",
+      "buy_price": null,
+      "sell_price": 45,
+      "icon_color": [210, 180, 80],
+      "max_stack": 99,
+      "energy_restore": 54
+    },
+    {
+      "id": "pancakes",
+      "name": "Pancakes",
+      "category": "food",
+      "description": "Fluffy and sweet. Restores 90 energy and 14 health.",
+      "buy_price": null,
+      "sell_price": 80,
+      "icon_color": [220, 170, 100],
+      "max_stack": 99,
+      "energy_restore": 90,
+      "health_restore": 14
+    },
+    {
+      "id": "blueberry_tart",
+      "name": "Blueberry Tart",
+      "category": "food",
+      "description": "A delicious blueberry tart. Restores 50 energy and 11 health.",
+      "buy_price": null,
+      "sell_price": 150,
+      "icon_color": [100, 80, 200],
+      "max_stack": 99,
+      "energy_restore": 50,
+      "health_restore": 11
+    },
+    {
+      "id": "pumpkin_soup",
+      "name": "Pumpkin Soup",
+      "category": "food",
+      "description": "A thick, warming soup. Restores 100 energy and 20 health.",
+      "buy_price": null,
+      "sell_price": 300,
+      "icon_color": [200, 100, 30],
+      "max_stack": 99,
+      "energy_restore": 100,
+      "health_restore": 20
+    },
+
+    {
+      "id": "wood",
+      "name": "Wood",
+      "category": "materials",
+      "description": "Obtained by chopping trees. Used in construction and crafting.",
+      "buy_price": 10,
+      "sell_price": 2,
+      "icon_color": [139, 80, 40],
+      "max_stack": 999
+    },
+    {
+      "id": "stone",
+      "name": "Stone",
+      "category": "materials",
+      "description": "Obtained by mining rocks. A sturdy building material.",
+      "buy_price": 20,
+      "sell_price": 2,
+      "icon_color": [150, 150, 150],
+      "max_stack": 999
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "category": "materials",
+      "description": "A fuel source used in furnaces and cooking. Found in mines.",
+      "buy_price": 150,
+      "sell_price": 15,
+      "icon_color": [50, 50, 50],
+      "max_stack": 999
+    },
+    {
+      "id": "copper_ore",
+      "name": "Copper Ore",
+      "category": "materials",
+      "description": "Raw copper ore. Smelt it in a furnace to make copper bars.",
+      "buy_price": null,
+      "sell_price": 5,
+      "icon_color": [180, 100, 50],
+      "max_stack": 999
+    },
+    {
+      "id": "iron_ore",
+      "name": "Iron Ore",
+      "category": "materials",
+      "description": "Raw iron ore found deeper in the mines. A valuable resource.",
+      "buy_price": null,
+      "sell_price": 10,
+      "icon_color": [130, 130, 140],
+      "max_stack": 999
+    },
+    {
+      "id": "fiber",
+      "name": "Fiber",
+      "category": "materials",
+      "description": "Gathered from weeds and grass. Used in many crafting recipes.",
+      "buy_price": null,
+      "sell_price": 1,
+      "icon_color": [130, 160, 80],
+      "max_stack": 999
+    },
+    {
+      "id": "mixed_seeds",
+      "name": "Mixed Seeds",
+      "category": "materials",
+      "description": "Mystery seeds! Could grow into any seasonal crop.",
+      "buy_price": null,
+      "sell_price": 20,
+      "icon_color": [160, 140, 60],
+      "max_stack": 999
+    },
+
+    {
+      "id": "carp",
+      "name": "Carp",
+      "category": "fish",
+      "description": "A common freshwater fish found in any season. Abundant but not very valuable.",
+      "buy_price": null,
+      "sell_price": 30,
+      "icon_color": [80, 140, 80],
+      "max_stack": 999
+    },
+    {
+      "id": "catfish",
+      "name": "Catfish",
+      "category": "fish",
+      "description": "Found in rivers during Spring and Autumn on rainy days.",
+      "buy_price": null,
+      "sell_price": 200,
+      "icon_color": [100, 80, 120],
+      "max_stack": 999
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "category": "fish",
+      "description": "A prized river fish. Runs in Autumn. Fetches a high price.",
+      "buy_price": null,
+      "sell_price": 520,
+      "icon_color": [220, 130, 90],
+      "max_stack": 999
+    },
+    {
+      "id": "sardine",
+      "name": "Sardine",
+      "category": "fish",
+      "description": "A small ocean fish found in Spring and Autumn. Common and affordable.",
+      "buy_price": null,
+      "sell_price": 40,
+      "icon_color": [80, 120, 180],
+      "max_stack": 999
+    },
+    {
+      "id": "tuna",
+      "name": "Tuna",
+      "category": "fish",
+      "description": "A large ocean fish found in Summer and Winter. Quite valuable.",
+      "buy_price": null,
+      "sell_price": 100,
+      "icon_color": [60, 90, 160],
+      "max_stack": 999
+    },
+    {
+      "id": "eel",
+      "name": "Eel",
+      "category": "fish",
+      "description": "Found in rivers during Spring and Autumn on rainy nights. Slippery but valuable.",
+      "buy_price": null,
+      "sell_price": 85,
+      "icon_color": [70, 100, 70],
+      "max_stack": 999
+    }
+  ]
+}

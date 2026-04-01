@@ -1,0 +1,154 @@
+{
+  "exportTimestamp": "2026-03-18T15-58-24",
+  "bodyType": "female",
+  "standardAnimations": {
+    "exported": {
+      "spellcast": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png",
+        "030 kimono__orange_.png",
+        "045 bodice__orange_.png",
+        "035 blouse__orange_.png"
+      ],
+      "thrust": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png",
+        "030 kimono__orange_.png",
+        "045 bodice__orange_.png",
+        "035 blouse__orange_.png"
+      ],
+      "walk": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png",
+        "030 kimono__orange_.png",
+        "045 bodice__orange_.png",
+        "035 blouse__orange_.png"
+      ],
+      "slash": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png",
+        "030 kimono__orange_.png",
+        "045 bodice__orange_.png",
+        "035 blouse__orange_.png"
+      ],
+      "shoot": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png",
+        "030 kimono__orange_.png",
+        "045 bodice__orange_.png",
+        "035 blouse__orange_.png"
+      ],
+      "hurt": [
+        "010 body_color__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png",
+        "030 kimono__orange_.png",
+        "045 bodice__orange_.png",
+        "035 blouse__orange_.png"
+      ],
+      "climb": [
+        "010 body_color__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png"
+      ],
+      "idle": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png",
+        "030 kimono__orange_.png",
+        "045 bodice__orange_.png"
+      ],
+      "jump": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png"
+      ],
+      "sit": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png"
+      ],
+      "emote": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png"
+      ],
+      "run": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png"
+      ],
+      "combat": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png"
+      ],
+      "1h_backslash": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png"
+      ],
+      "1h_halfslash": [
+        "010 body_color__light_.png",
+        "101 neutral__light_.png",
+        "100 human_female__light_.png",
+        "105 eye_color__green_.png",
+        "120 long__light_brown_.png"
+      ]
+    },
+    "failed": {
+      "spellcast": [],
+      "thrust": [],
+      "walk": [],
+      "slash": [],
+      "shoot": [],
+      "hurt": [],
+      "climb": [],
+      "idle": [],
+      "jump": [],
+      "sit": [],
+      "emote": [],
+      "run": [],
+      "combat": [],
+      "1h_backslash": [],
+      "1h_halfslash": []
+    }
+  },
+  "customAnimations": {
+    "exported": {},
+    "failed": {}
+  },
+  "frameSize": 64,
+  "frameCounts": {}
+}

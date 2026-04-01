@@ -1,0 +1,116 @@
+# Game Configuration
+
+# Window Settings
+WINDOW_WIDTH = 1280
+WINDOW_HEIGHT = 720
+FPS = 60
+TITLE = "Farmgame"
+
+# Tile Settings
+TILE_SIZE = 32
+MAP_WIDTH = 100  # Number of tiles horizontally
+MAP_HEIGHT = 80  # Number of tiles vertically
+
+# Player Settings
+PLAYER_SPEED = 3  # Pixels per frame
+PLAYER_START_X = 5  # Starting tile X
+PLAYER_START_Y = 5  # Starting tile Y
+PLAYER_SPRITE_DRAW_SIZE = TILE_SIZE * 3  # On-screen size in pixels
+PLAYER_SPRITE_IS_SHEET = False  # True if player.png is a spritesheet
+PLAYER_SPRITE_FRAME_SIZE = TILE_SIZE  # Frame size to crop when using spritesheet
+
+# LPC direction rows (Character1 sheets are 4 rows high)
+# Default order for Universal LPC: down, left, right, up
+PLAYER_ROW_DOWN = 0
+PLAYER_ROW_LEFT = 1
+PLAYER_ROW_RIGHT = 2
+PLAYER_ROW_UP = 3
+
+# If your sheet has only a left-facing row, this will generate right-facing frames by flipping left.
+PLAYER_FLIP_RIGHT_FROM_LEFT = True
+
+# Camera Settings
+CAMERA_OFFSET_X = WINDOW_WIDTH // 2
+CAMERA_OFFSET_Y = WINDOW_HEIGHT // 2
+
+# World Generation
+WORLD_SEED = 1337
+START_SAFE_RADIUS = 6
+START_CLEARING_WIDTH = 18
+START_CLEARING_HEIGHT = 14
+START_FARM_PLOT_WIDTH = 8
+START_FARM_PLOT_HEIGHT = 6
+DIRT_PATCH_COUNT = 18
+DIRT_PATCH_MIN_RADIUS = 3
+DIRT_PATCH_MAX_RADIUS = 8
+POND_COUNT = 6
+POND_MIN_RADIUS = 3
+POND_MAX_RADIUS = 6
+STONE_PATCH_COUNT = 10
+STONE_PATCH_MIN_RADIUS = 2
+STONE_PATCH_MAX_RADIUS = 4
+TREE_GROVE_COUNT = 20
+TREE_GROVE_MIN_SIZE = 5
+TREE_GROVE_MAX_SIZE = 10
+TREE_GROVE_SPREAD = 5
+
+# Minimap
+MINIMAP_WIDTH = 180
+MINIMAP_HEIGHT = 140
+MINIMAP_MARGIN = 14
+MINIMAP_BG_COLOR = (18, 12, 6, 210)
+MINIMAP_BORDER_COLOR = (190, 160, 95, 255)
+MINIMAP_PLAYER_COLOR = (255, 240, 120, 255)
+MINIMAP_VIEWPORT_COLOR = (255, 255, 255, 110)
+
+# Tool Use
+TOOL_USE_DURATION_MS = 3000
+TOOL_USE_GRASS_DURATION_MS = 2000
+TOOL_USE_TREE_DURATION_MS = 3000
+TOOL_INTERACT_RADIUS_TILES = 4
+TOOL_USE_BAR_WIDTH = 48
+TOOL_USE_BAR_HEIGHT = 6
+TOOL_USE_BAR_OFFSET_Y = 18
+TOOL_USE_BAR_FILL = (225, 190, 90, 255)
+TOOL_USE_BAR_BG = (60, 40, 15, 230)
+TOOL_USE_BAR_BORDER = (245, 225, 160, 255)
+TOOL_HIGHLIGHT_FILL = (255, 230, 120, 60)
+TOOL_HIGHLIGHT_BORDER = (255, 240, 180, 210)
+
+# Colors (RGB)
+COLOR_BLACK = (0, 0, 0)
+COLOR_WHITE = (255, 255, 255)
+COLOR_GREEN = (34, 139, 34)
+COLOR_BROWN = (139, 69, 19)
+COLOR_GRAY = (128, 128, 128)
+
+# Tile Types
+TILE_GRASS = 0
+TILE_DIRT = 1
+TILE_WATER = 2
+TILE_STONE = 3
+TILE_WOOD = 4
+
+# Game Time
+GAME_START_HOUR = 6          # 6:00 AM
+GAME_END_HOUR = 22           # 10:00 PM
+GAME_MINUTES_PER_SECOND = 1  # In-game minutes that pass per real second
+DAYS_PER_SEASON = 28
+SEASONS = ["Spring", "Summer", "Autumn", "Winter"]
+
+# Player Stats
+PLAYER_MAX_HEALTH = 100
+PLAYER_MAX_ENERGY = 100
+PLAYER_START_COINS = 500
+
+# UI Colors (RGBA where alpha is used)
+UI_PANEL_COLOR       = (22, 14,  6, 200)
+UI_HEALTH_COLOR      = (200,  50,  50, 255)
+UI_HEALTH_BG_COLOR   = ( 70,  15,  15, 255)
+UI_ENERGY_COLOR      = (220, 180,  50, 255)
+UI_ENERGY_BG_COLOR   = ( 70,  55,  10, 255)
+UI_HOTBAR_ACTIVE     = ( 90,  65,  25, 230)
+UI_HOTBAR_INACTIVE   = ( 45,  30,  10, 180)
+UI_HOTBAR_BORDER_ON  = (255, 210,  80, 255)
+UI_HOTBAR_BORDER_OFF = (110,  80,  35, 255)
+UI_COIN_COLOR        = (255, 215,   0, 255)
